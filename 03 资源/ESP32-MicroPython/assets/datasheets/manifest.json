@@ -1,0 +1,105 @@
+[
+  {
+    "model": "BMP280",
+    "category": "气压 / 温度",
+    "interface": "I2C / SPI",
+    "address": "0x76 或 0x77",
+    "voltage": "3.3V",
+    "specs": "300–1100 hPa，温度补偿",
+    "file": "BMP280.pdf",
+    "projects": ["PM5350PMonitor4ESP32S3"],
+    "note": "寄存器与补偿算法见 REC-0005"
+  },
+  {
+    "model": "HDC1080",
+    "category": "温湿度",
+    "interface": "I2C",
+    "address": "0x40",
+    "voltage": "3.3V",
+    "specs": "湿度 ±2%RH，温度 ±0.2°C",
+    "file": "HDC1080.pdf",
+    "projects": ["PM5350PMonitor4ESP32S3", "CustomMicropython"],
+    "note": "上电后需等待转换完成"
+  },
+  {
+    "model": "BH1750",
+    "category": "光照",
+    "interface": "I2C",
+    "address": "0x23（ADDR 拉高为 0x5C）",
+    "voltage": "3.3V",
+    "specs": "1–65535 lx",
+    "file": "BH1750.pdf",
+    "projects": ["PM5350PMonitor4ESP32S3"],
+    "note": ""
+  },
+  {
+    "model": "GXTH35",
+    "category": "温湿度",
+    "interface": "I2C",
+    "address": "以手册为准",
+    "voltage": "3.3V",
+    "specs": "温湿度，具体量程见手册",
+    "file": "GXTH35.pdf",
+    "projects": ["PM5350PMonitor4ESP32S3"],
+    "note": "地址与命令集以手册为准，接入前先确认"
+  },
+  {
+    "model": "PMS5003I",
+    "category": "颗粒物",
+    "interface": "I2C / UART",
+    "address": "I2C 模式需 SET 引脚接地",
+    "voltage": "5V",
+    "specs": "PM1.0 / PM2.5 / PM10",
+    "file": "PMS5003I.pdf",
+    "projects": ["ReadingLampController4ESP32S3"],
+    "note": "上电预热约 10 秒；无温湿度参数，见 CON-0010"
+  },
+  {
+    "model": "LM75A",
+    "category": "温度",
+    "interface": "I2C",
+    "address": "0x48–0x4F",
+    "voltage": "3.3V",
+    "specs": "±2°C，-55–125°C",
+    "file": "LM75A.pdf",
+    "projects": ["ReadingLampController4ESP32S3"],
+    "note": "TI SNOS808 数据手册",
+    "url": "https://www.ti.com/lit/ds/symlink/lm75a.pdf"
+  },
+  {
+    "model": "HTU21D",
+    "category": "温湿度",
+    "interface": "I2C",
+    "address": "0x40",
+    "voltage": "3.3V",
+    "specs": "湿度 ±2%RH，温度 ±0.3°C",
+    "file": "HTU21D.pdf",
+    "projects": ["ReadingLampController4ESP32S3"],
+    "note": "TE 官方直链返回 403，使用 Adafruit 镜像（HPC199_6）",
+    "url": "https://cdn-shop.adafruit.com/datasheets/1899_HTU21D.pdf"
+  },
+  {
+    "model": "SHT20",
+    "category": "温湿度",
+    "interface": "I2C",
+    "address": "0x40",
+    "voltage": "3.3V",
+    "specs": "湿度 ±3%RH，温度 ±0.3°C",
+    "file": "SHT20.pdf",
+    "projects": ["ReadingLampController4ESP32S3"],
+    "note": "Sensirion 官方数据手册",
+    "url": "https://sensirion.com/media/documents/CCDE1377/635000A2/Sensirion_Datasheet_Humidity_Sensor_SHT20.pdf"
+  },
+  {
+    "model": "PM5350",
+    "category": "电能计量",
+    "interface": "Modbus RTU / TCP",
+    "address": "从站地址可配置",
+    "voltage": "3.3V 逻辑",
+    "specs": "三相电压、电流、功率、电能",
+    "file": "PM5350.pdf",
+    "projects": ["PM5350PMonitor4ESP32S3"],
+    "note": "Schneider PowerLogic PM5350 用户手册 JPT40398-02",
+    "url": "https://download.schneider-electric.com/files?p_Doc_Ref=JPT40398&p_enDocType=User+guide&p_File_Name=JPT40398-02.pdf"
+  }
+]
